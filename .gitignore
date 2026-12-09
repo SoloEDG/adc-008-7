@@ -3,6 +3,7 @@ dist/
 /native/bench
 /native/service
 /native/test-cpu
+/native/build/
 
 # PINRU annotation baseline
 node_modules/
